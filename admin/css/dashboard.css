@@ -1,0 +1,130 @@
+
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #090909, #1a1a1a, #360808);
+    min-height: 100vh;
+    color: #fff;
+    padding: 30px;
+}
+
+/* กล่องหลัก */
+.container {
+    max-width: 1100px;
+    margin: 50px auto;
+}
+
+/* ส่วนหัว */
+.header {
+    background: #151515;
+    padding: 35px;
+    border: 1px solid #3a1717;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(220, 20, 60, 0.15);
+    margin-bottom: 35px;
+}
+
+.header h1 {
+    color: #ff3333;
+    margin-bottom: 15px;
+}
+
+.header h3 {
+    color: #ddd;
+    font-weight: normal;
+}
+
+/* หัวข้อเมนู */
+.menu-title {
+    color: #ff3333;
+    margin-bottom: 20px;
+}
+
+/* เมนู Dashboard */
+.menu {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.menu-card {
+    background: #151515;
+    padding: 35px 20px;
+    border: 1px solid #3a1717;
+    border-radius: 12px;
+    text-align: center;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-5px);
+    border-color: #e60026;
+    box-shadow: 0 0 18px rgba(230, 0, 38, 0.25);
+}
+
+.menu-card h3 {
+    color: #fff;
+    margin-bottom: 12px;
+}
+
+.menu-card p {
+    color: #aaa;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 22px;
+}
+
+/* ปุ่มเมนู */
+.menu-card a {
+    display: inline-block;
+    padding: 11px 22px;
+    background: #c40024;
+    color: white;
+    text-decoration: none;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.menu-card a:hover {
+    background: #ff173d;
+    box-shadow: 0 0 12px rgba(255, 23, 61, 0.4);
+}
+
+/* ปุ่มออกจากระบบ */
+.logout {
+    display: inline-block;
+    margin-top: 30px;
+    padding: 12px 25px;
+    background: #333;
+    color: #fff;
+    text-decoration: none;
+    border: 1px solid #555;
+    border-radius: 7px;
+    transition: 0.3s;
+}
+
+.logout:hover {
+    background: #c40024;
+    border-color: #c40024;
+}
+
+/* รองรับมือถือ */
+@media (max-width: 700px) {
+    .menu {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding: 15px;
+    }
+
+    .header {
+        padding: 25px;
+    }
+}

@@ -1,0 +1,114 @@
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* พื้นหลัง */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #090909, #1a1a1a, #360808);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+/* กล่อง Login */
+.login-container {
+    background: #151515;
+    width: 100%;
+    max-width: 400px;
+    padding: 35px;
+    border: 1px solid #3a1717;
+    border-radius: 15px;
+    box-shadow: 0 10px 35px rgba(220, 20, 60, 0.2);
+}
+
+/* หัวข้อ */
+h2 {
+    text-align: center;
+    color: #ff3333;
+    margin-bottom: 10px;
+}
+
+.login-container p {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 25px;
+}
+
+/* Label */
+label {
+    display: block;
+    margin-bottom: 7px;
+    font-weight: bold;
+    color: #eee;
+}
+
+/* ช่องกรอกข้อมูล */
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 18px;
+    background: #222;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 7px;
+    font-size: 15px;
+}
+
+input:focus {
+    outline: none;
+    border-color: #e60026;
+    box-shadow: 0 0 8px rgba(230, 0, 38, 0.35);
+}
+
+/* ปุ่มเข้าสู่ระบบ */
+button {
+    width: 100%;
+    padding: 13px;
+    background: #c40024;
+    color: white;
+    border: none;
+    border-radius: 7px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #ff173d;
+    box-shadow: 0 0 15px rgba(255, 23, 61, 0.4);
+}
+
+/* ลิงก์สมัครสมาชิก */
+.register-link {
+    text-align: center;
+    margin-top: 20px;
+    color: #aaa;
+}
+
+.register-link a {
+    color: #ff3333;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.register-link a:hover {
+    color: #ff6677;
+    text-decoration: underline;
+}
+
+/* ข้อความแจ้งเตือน */
+.error {
+    color: #ff7777;
+    background: #351010;
+    border: 1px solid #7a2020;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+}

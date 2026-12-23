@@ -1,0 +1,231 @@
+
+/* ตั้งค่าพื้นฐาน */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #111111;
+    color: #ffffff;
+    margin: 0;
+    padding: 30px;
+}
+
+/* กล่องเนื้อหาหลัก */
+.container {
+    max-width: 1200px;
+    margin: auto;
+    background: #1b1b1b;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, 0.5);
+}
+
+/* ส่วนหัว */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+}
+
+h1 {
+    color: #ffffff;
+    margin: 0;
+}
+
+/* ปุ่มทั่วไป */
+.btn {
+    display: inline-block;
+    padding: 10px 16px;
+    border-radius: 6px;
+    text-decoration: none;
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* ปุ่มเพิ่มหนังสือ */
+.btn-add {
+    background: #dc2626;
+}
+
+.btn-add:hover {
+    background: #ff3333;
+    box-shadow: 0 0 12px rgba(255, 0, 0, 0.5);
+}
+
+/* ปุ่มแก้ไข */
+.btn-edit {
+    background: #b91c1c;
+}
+
+.btn-edit:hover {
+    background: #ef4444;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.4);
+}
+
+/* ปุ่มลบ */
+.btn-delete {
+    background: #7f1d1d;
+}
+
+.btn-delete:hover {
+    background: #dc2626;
+}
+
+/* ช่องค้นหา */
+.search-box {
+    margin-bottom: 20px;
+    display: flex;
+    gap: 10px;
+}
+
+.search-box input {
+    padding: 11px 14px;
+    width: 320px;
+    background: #262626;
+    color: white;
+    border: 1px solid #444;
+    border-radius: 6px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.search-box input:focus {
+    border-color: #dc2626;
+    box-shadow: 0 0 8px rgba(220, 38, 38, 0.4);
+}
+
+.search-box input::placeholder {
+    color: #999;
+}
+
+.search-box button {
+    padding: 10px 20px;
+    background: #dc2626;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.search-box button:hover {
+    background: #ff3333;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.5);
+}
+
+/* ตารางหนังสือ */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: #202020;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border-bottom: 1px solid #383838;
+}
+
+th {
+    background: #9f1717;
+    color: white;
+    font-weight: bold;
+}
+
+td {
+    color: #dddddd;
+}
+
+tr:hover {
+    background: #2c2020;
+}
+
+/* กรณีไม่มีหนังสือ */
+.empty {
+    padding: 30px;
+    color: #aaaaaa;
+}
+
+/* ปุ่มกลับหน้าหลัก */
+.back {
+    display: inline-block;
+    margin-bottom: 20px;
+    color: #ff5555;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.back:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px #ff0000;
+}
+
+/* ปรับหน้าจอมือถือ */
+@media (max-width: 768px) {
+    body {
+        padding: 12px;
+    }
+
+    .container {
+        padding: 15px;
+        overflow-x: auto;
+    }
+
+    .header {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+
+    .search-box input {
+        width: 100%;
+    }
+
+    table {
+        min-width: 750px;
+    }
+}
+
+/* ช่องรูปปก */
+.image-cell {
+    width: 110px;
+    padding: 10px;
+}
+
+/* รูปปกหนังสือ */
+.book-cover {
+    width: 65px;
+    height: 90px;
+    object-fit: contain;
+    background: #292929;
+    border: 1px solid #555;
+    border-radius: 6px;
+    box-shadow: 0 0 8px rgba(220, 38, 38, 0.3);
+    transition: 0.3s;
+}
+
+.book-cover:hover {
+    transform: scale(1.2);
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.6);
+}
+
+/* กรณีไม่มีรูป */
+.no-image {
+    width: 65px;
+    height: 90px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #292929;
+    color: #999;
+    border: 1px dashed #666;
+    border-radius: 6px;
+    font-size: 11px;
+}
