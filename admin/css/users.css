@@ -1,0 +1,242 @@
+
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* พื้นหลัง */
+body {
+    font-family: Arial, sans-serif;
+    background: #101010;
+    padding: 30px;
+    color: #f5f5f5;
+}
+
+/* กล่องหลัก */
+.container {
+    max-width: 1300px;
+    margin: auto;
+    background: #1b1b1b;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    box-shadow: 0 5px 25px rgba(255, 0, 0, 0.08);
+}
+
+/* ปุ่มกลับ */
+.back {
+    display: inline-block;
+    color: #aaa;
+    text-decoration: none;
+    margin-bottom: 25px;
+}
+
+.back:hover {
+    color: #ff3333;
+}
+
+/* ส่วนหัว */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 25px;
+    border-left: 4px solid #e60000;
+    padding-left: 15px;
+}
+
+.header h1 {
+    margin-bottom: 8px;
+    color: white;
+}
+
+.header p {
+    color: #999;
+}
+
+/* จำนวนสมาชิก */
+.member-count {
+    background: #252525;
+    border: 1px solid #444;
+    padding: 15px 20px;
+    border-radius: 8px;
+    color: #aaa;
+}
+
+.member-count strong {
+    color: #ff3333;
+    font-size: 24px;
+    margin: 0 5px;
+}
+
+/* ช่องค้นหา */
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px;
+    background: #252525;
+    border: 1px solid #444;
+    border-radius: 6px;
+    color: white;
+    font-size: 15px;
+}
+
+.search-box input:focus {
+    outline: none;
+    border-color: #e60000;
+}
+
+.search-box button {
+    padding: 12px 22px;
+    background: #e60000;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background: #ff2929;
+}
+
+.reset {
+    padding: 12px 18px;
+    background: #333;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+}
+
+/* ตาราง */
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    min-width: 850px;
+}
+
+thead {
+    background: #300000;
+}
+
+th {
+    color: #ff5555;
+    padding: 15px;
+    text-align: left;
+    white-space: nowrap;
+}
+
+td {
+    padding: 14px 15px;
+    border-bottom: 1px solid #333;
+    color: #ddd;
+}
+
+tbody tr:hover {
+    background: #252020;
+}
+
+/* ป้ายสิทธิ์ */
+.role {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+.role.admin {
+    background: #471313;
+    color: #ff7777;
+}
+
+.role.member {
+    background: #252525;
+    color: #ccc;
+    border: 1px solid #555;
+}
+
+/* ปุ่มลบ */
+.btn-delete {
+    padding: 8px 14px;
+    background: #8b0000;
+    border: 1px solid #b30000;
+    border-radius: 5px;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-delete:hover {
+    background: #d00000;
+    box-shadow: 0 0 10px rgba(255, 0, 0, 0.3);
+}
+
+/* บัญชี Admin */
+.protected {
+    color: #888;
+    font-size: 13px;
+}
+
+/* ไม่มีข้อมูล */
+.empty {
+    text-align: center;
+    padding: 35px;
+    color: #888;
+}
+
+/* แจ้งเตือน */
+.alert {
+    padding: 13px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+.error {
+    background: #3b1111;
+    color: #ff7777;
+    border: 1px solid #a52222;
+}
+
+.success {
+    background: #17351f;
+    color: #83e69a;
+    border: 1px solid #287a3c;
+}
+
+/* มือถือ */
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 18px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .search-box {
+        flex-wrap: wrap;
+    }
+
+    .search-box input {
+        flex-basis: 100%;
+    }
+}

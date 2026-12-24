@@ -126,3 +126,23 @@ body {
         padding: 25px;
     }
 }
+
+/* แจ้งเตือน */
+.alert {
+    padding: 14px;
+    margin-bottom: 20px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+.alert.success {
+    background: #123d22;
+    color: #65e58c;
+    border: 1px solid #16803c;
+}
+
+.alert.error {
+    background: #500000;
+    color: #ff7777;
+    border: 1px solid #e50914;
+}

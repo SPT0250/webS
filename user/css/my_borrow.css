@@ -1,0 +1,216 @@
+
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101010;
+    color: white;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ส่วนหัว */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e50914;
+}
+
+.header h1 {
+    color: #ff3030;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #aaa;
+}
+
+/* ปุ่มกลับ */
+.btn-back {
+    background: #444;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn-back:hover {
+    background: #e50914;
+}
+
+/* จำนวนหนังสือ */
+.book-count {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+.book-count span {
+    color: #ff3030;
+    font-weight: bold;
+    font-size: 20px;
+    margin: 0 5px;
+}
+
+/* รายการหนังสือ */
+.book-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+/* การ์ดหนังสือ */
+.book-card {
+    background: #1b1b1b;
+    border: 1px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    border-color: #e50914;
+    transform: translateY(-4px);
+}
+
+/* รูปปกหนังสือ */
+.book-image {
+    width: 100%;
+    height: 240px;
+    background: #252525;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.book-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.no-image {
+    color: #777;
+}
+
+/* รายละเอียดหนังสือ */
+.book-info {
+    padding: 18px;
+}
+
+.book-info h3 {
+    color: #ff5555;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.book-info p {
+    color: #ccc;
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+
+/* สถานะหนังสือ */
+.book-status {
+    margin-top: 15px;
+}
+
+.book-status span {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+/* รออนุมัติ */
+.status-pending {
+    background: #493b13;
+    color: #ffd45c;
+    border: 1px solid #80651d;
+}
+
+/* กำลังยืม */
+.status-borrowed {
+    background: #123d22;
+    color: #65e58c;
+    border: 1px solid #16803c;
+}
+
+/* เกินกำหนดคืน */
+.status-overdue {
+    background: #500000;
+    color: #ff7777;
+    border: 1px solid #e50914;
+}
+
+/* ไม่พบข้อมูล */
+.no-data {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 50px;
+    background: #1b1b1b;
+    border: 1px solid #333;
+    border-radius: 10px;
+    color: #999;
+}
+
+.no-data h3 {
+    color: #ff5555;
+    margin-bottom: 12px;
+}
+
+.no-data p {
+    margin-bottom: 20px;
+}
+
+/* ปุ่มเลือกดูหนังสือ */
+.btn-browse {
+    display: inline-block;
+    padding: 11px 20px;
+    background: #e50914;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+    transition: 0.3s;
+}
+
+.btn-browse:hover {
+    background: #b8000b;
+}
+
+/* รองรับมือถือ */
+@media (max-width: 600px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .book-list {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 12px;
+    }
+
+    .book-image {
+        height: 190px;
+    }
+
+}

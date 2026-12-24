@@ -128,3 +128,16 @@ body {
         padding: 25px;
     }
 }
+.logout {
+    display: inline-block;
+    background: #e50914;
+    color: white;
+    padding: 10px 20px;
+    border-radius: 6px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.logout:hover {
+    background: #b8000b;
+}

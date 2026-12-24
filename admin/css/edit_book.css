@@ -1,0 +1,203 @@
+
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* พื้นหลัง */
+body {
+    font-family: Arial, sans-serif;
+    background: #101010;
+    padding: 30px;
+    color: #f5f5f5;
+}
+
+/* กล่องหลัก */
+.container {
+    max-width: 700px;
+    margin: auto;
+    background: #1b1b1b;
+    padding: 30px;
+    border-radius: 12px;
+    border: 1px solid #333;
+    box-shadow: 0 5px 25px rgba(255, 0, 0, 0.08);
+}
+
+/* ปุ่มกลับ */
+.back {
+    display: inline-block;
+    color: #aaa;
+    text-decoration: none;
+    margin-bottom: 25px;
+    transition: 0.3s;
+}
+
+.back:hover {
+    color: #ff3333;
+}
+
+/* ส่วนหัว */
+.header {
+    margin-bottom: 25px;
+    border-left: 4px solid #e60000;
+    padding-left: 15px;
+}
+
+.header h1 {
+    margin-bottom: 8px;
+    color: #fff;
+}
+
+.header p {
+    color: #999;
+}
+
+/* ช่องกรอกข้อมูล */
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    color: #eee;
+}
+
+.form-group input {
+    width: 100%;
+    padding: 12px;
+    background: #252525;
+    border: 1px solid #444;
+    border-radius: 6px;
+    color: #fff;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+.form-group input:focus {
+    outline: none;
+    border-color: #e60000;
+    box-shadow: 0 0 8px rgba(230, 0, 0, 0.25);
+}
+
+.form-group input:disabled {
+    background: #303030;
+    color: #888;
+}
+
+/* รูปปกหนังสือ */
+.book-cover {
+    width: 120px;
+    height: 160px;
+    object-fit: cover;
+    border-radius: 6px;
+    border: 1px solid #555;
+    margin-top: 5px;
+}
+
+/* คำอธิบาย */
+.form-group small {
+    display: block;
+    margin-top: 8px;
+    color: #999;
+}
+
+.form-group p {
+    color: #888;
+}
+
+/* กล่องแจ้งเตือน */
+.error {
+    background: #3b1111;
+    color: #ff7777;
+    border: 1px solid #a52222;
+    padding: 12px;
+    border-radius: 6px;
+    margin-bottom: 20px;
+}
+
+/* กลุ่มปุ่ม */
+.buttons {
+    display: flex;
+    gap: 10px;
+    margin-top: 30px;
+}
+
+/* ปุ่มทั่วไป */
+.btn-save,
+.btn-cancel {
+    padding: 12px 22px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    text-decoration: none;
+    font-size: 15px;
+    transition: 0.3s;
+}
+
+/* ปุ่มบันทึก */
+.btn-save {
+    background: #e60000;
+    color: white;
+}
+
+.btn-save:hover {
+    background: #ff2929;
+    box-shadow: 0 0 12px rgba(255, 0, 0, 0.4);
+}
+
+/* ปุ่มยกเลิก */
+.btn-cancel {
+    background: #333;
+    color: #ddd;
+    border: 1px solid #555;
+}
+
+.btn-cancel:hover {
+    background: #444;
+    color: white;
+}
+
+/* ปุ่มลบหนังสือ */
+.btn-delete {
+    width: 100%;
+    margin-top: 15px;
+    padding: 12px;
+    background: #8b0000;
+    color: white;
+    border: 1px solid #b30000;
+    border-radius: 6px;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-delete:hover {
+    background: #d00000;
+    box-shadow: 0 0 15px rgba(255, 0, 0, 0.35);
+}
+
+/* รองรับมือถือ */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .container {
+        padding: 20px;
+    }
+
+    .buttons {
+        flex-direction: column;
+    }
+
+    .btn-save,
+    .btn-cancel {
+        text-align: center;
+        width: 100%;
+    }
+}
+    

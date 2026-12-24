@@ -48,7 +48,11 @@ require_once "../config/admin_auth.php";
 
         </div>
 
-        <a href="../logout.php" class="logout">ออกจากระบบ</a>
+        <a href="../logout.php"
+   class="logout"
+   onclick="return confirm('คุณต้องการออกจากระบบใช่หรือไม่?');">
+    ออกจากระบบ
+</a>
 
     </div>
 

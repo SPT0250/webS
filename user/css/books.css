@@ -1,0 +1,245 @@
+
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101010;
+    color: white;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ส่วนหัว */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e50914;
+}
+
+.header h1 {
+    color: #ff3030;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #aaa;
+}
+
+.btn-back {
+    background: #444;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+.btn-back:hover {
+    background: #666;
+}
+
+/* ช่องค้นหา */
+.search-form {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.search-form input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #444;
+    border-radius: 6px;
+    background: #252525;
+    color: white;
+    outline: none;
+}
+
+.search-form input:focus {
+    border-color: #e50914;
+}
+
+.search-form button,
+.btn-clear {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    color: white;
+    text-decoration: none;
+}
+
+.search-form button {
+    background: #e50914;
+}
+
+.search-form button:hover {
+    background: #b8000b;
+}
+
+.btn-clear {
+    background: #555;
+}
+
+/* จำนวนหนังสือ */
+.book-count {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+/* รายการหนังสือ */
+.book-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+/* กล่องหนังสือ */
+.book-card {
+    background: #1b1b1b;
+    border: 1px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.book-card:hover {
+    border-color: #e50914;
+    transform: translateY(-4px);
+}
+
+/* รูปปก */
+.book-image {
+    width: 100%;
+    height: 240px;
+    background: #252525;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.book-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.no-image {
+    color: #777;
+}
+
+/* รายละเอียด */
+.book-info {
+    padding: 18px;
+}
+
+.book-info h3 {
+    color: #ff5555;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.book-info p {
+    color: #ccc;
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+
+.available {
+    color: #65e58c !important;
+    font-weight: bold;
+    margin-top: 12px;
+}
+
+/* ปุ่มยืม */
+.btn-borrow,
+.btn-unavailable {
+    display: block;
+    width: 100%;
+    padding: 11px;
+    margin-top: 15px;
+    text-align: center;
+    border: none;
+    border-radius: 6px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+}
+
+.btn-borrow {
+    background: #e50914;
+}
+
+.btn-borrow:hover {
+    background: #b8000b;
+}
+
+.btn-unavailable {
+    background: #444;
+    color: #aaa;
+    cursor: not-allowed;
+}
+
+/* ไม่พบข้อมูล */
+.no-data {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 50px;
+    background: #1b1b1b;
+    border-radius: 8px;
+    color: #999;
+}
+
+/* รองรับมือถือ */
+@media (max-width: 600px) {
+    body {
+        padding: 15px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .search-form {
+        flex-wrap: wrap;
+    }
+
+    .search-form input {
+        flex-basis: 100%;
+    }
+}
+
+/* ช่องเลือกหมวดหมู่ */
+.search-form select {
+    padding: 12px 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 15px;
+    background: white;
+    cursor: pointer;
+    outline: none;
+}
+
+/* เมื่อคลิกเลือกหมวดหมู่ */
+.search-form select:focus {
+    border-color: #3498db;
+}
+
+/* ปรับช่องค้นหา */
+.search-form input {
+    flex: 1;
+    min-width: 200px;
+}

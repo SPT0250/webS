@@ -1,0 +1,268 @@
+
+/* ตั้งค่าพื้นฐาน */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101010;
+    color: white;
+    padding: 30px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* ส่วนหัว */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    padding-bottom: 20px;
+    border-bottom: 2px solid #e50914;
+}
+
+.header h1 {
+    color: #ff3030;
+    margin-bottom: 8px;
+}
+
+.header p {
+    color: #aaa;
+}
+
+/* ปุ่มกลับ */
+.btn-back {
+    background: #444;
+    color: white;
+    text-decoration: none;
+    padding: 10px 18px;
+    border-radius: 6px;
+}
+
+.btn-back:hover {
+    background: #666;
+}
+
+/* สรุปจำนวนคำขอ */
+.summary {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.summary-card {
+    background: #1b1b1b;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+}
+
+.summary-card h3 {
+    color: #aaa;
+    font-size: 15px;
+    margin-bottom: 12px;
+}
+
+.summary-card p {
+    color: #fff;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.pending-box {
+    border-color: #80651d;
+}
+
+.pending-box p {
+    color: #ffd45c;
+}
+
+.approved-box {
+    border-color: #16803c;
+}
+
+.approved-box p {
+    color: #65e58c;
+}
+
+.rejected-box {
+    border-color: #e50914;
+}
+
+.rejected-box p {
+    color: #ff5555;
+}
+
+/* จำนวนรายการ */
+.request-count {
+    color: #aaa;
+    margin-bottom: 20px;
+}
+
+/* รายการคำขอ */
+.request-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+    gap: 22px;
+}
+
+/* การ์ดคำขอ */
+.request-card {
+    background: #1b1b1b;
+    border: 1px solid #333;
+    border-radius: 10px;
+    overflow: hidden;
+    transition: 0.3s;
+}
+
+.request-card:hover {
+    border-color: #e50914;
+    transform: translateY(-4px);
+}
+
+/* รูปปก */
+.book-image {
+    width: 100%;
+    height: 240px;
+    background: #252525;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.book-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.no-image {
+    color: #777;
+}
+
+/* รายละเอียด */
+.request-info {
+    padding: 18px;
+}
+
+.request-info h3 {
+    color: #ff5555;
+    margin-bottom: 12px;
+    font-size: 18px;
+}
+
+.request-info p {
+    color: #ccc;
+    margin-bottom: 9px;
+    font-size: 14px;
+}
+
+/* สถานะ */
+.status {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+    margin: 8px 0 12px;
+}
+
+.status-pending {
+    background: #493b13;
+    color: #ffd45c;
+    border: 1px solid #80651d;
+}
+
+.status-approved {
+    background: #123d22;
+    color: #65e58c;
+    border: 1px solid #16803c;
+}
+
+.status-rejected {
+    background: #500000;
+    color: #ff7777;
+    border: 1px solid #e50914;
+}
+
+.status-returned {
+    background: #252525;
+    color: #aaa;
+    border: 1px solid #555;
+}
+
+.status-detail {
+    color: #999 !important;
+    font-size: 13px !important;
+    line-height: 1.6;
+}
+
+/* ไม่มีข้อมูล */
+.no-data {
+    grid-column: 1 / -1;
+    text-align: center;
+    padding: 50px;
+    background: #1b1b1b;
+    border: 1px solid #333;
+    border-radius: 10px;
+    color: #999;
+}
+
+.no-data h3 {
+    color: #ff5555;
+    margin-bottom: 12px;
+}
+
+.no-data p {
+    margin-bottom: 20px;
+}
+
+/* ปุ่มเลือกหนังสือ */
+.btn-browse {
+    display: inline-block;
+    padding: 11px 20px;
+    background: #e50914;
+    color: white;
+    text-decoration: none;
+    border-radius: 6px;
+}
+
+.btn-browse:hover {
+    background: #b8000b;
+}
+
+/* รองรับมือถือ */
+@media (max-width: 700px) {
+
+    body {
+        padding: 15px;
+    }
+
+    .header {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .summary {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .request-list {
+        grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+        gap: 12px;
+    }
+
+    .book-image {
+        height: 190px;
+    }
+}
